@@ -11,5 +11,4 @@ Then I expect this
 Scenario: Scenario 2
 Given I am authenticated in
  
-
 ```
