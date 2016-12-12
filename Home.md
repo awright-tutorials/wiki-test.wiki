@@ -9,7 +9,7 @@ When that happens
 Then I expect this
 
 Scenario: Scenario 2
-Given I am authenticated in
+Given [I am authenticated in](https://github.com/awright-tutorials/wiki-test/wiki/Authentication)
  
 
 ```
