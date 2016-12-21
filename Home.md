@@ -12,3 +12,6 @@ Scenario: Scenario 2
 Given I am authenticated in
  
 ```
+
+[[Given I am a user whose organization has Account Balances]]
+
